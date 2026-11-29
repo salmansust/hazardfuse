@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use HazardFuse, please cite the software and the paper below."
+title: "HazardFuse: hazard-index-guided band attention and spatial embedding fusion for mapping leached-metal-associated hazard"
+type: software
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/salmansust/hazardfuse"
+authors:
+  - family-names: Karim
+    given-names: Salman
+    affiliation: "Department of Mining and Minerals Engineering, Virginia Tech"
+keywords:
+  - band attention
+  - spatial embedding fusion
+  - remote sensing
+  - groundwater hazard
+  - coal combustion residuals
+  - leached metals
+references:
+  - type: dataset
+    title: "Multisource remote sensing dataset for leached metal hazard mapping at four coal combustion residual sites in Virginia, USA (2019–2025)"
+    authors:
+      - family-names: Karim
+        given-names: Salman
+    year: 2026
+    version: "1.0"
+    publisher:
+      name: Zenodo
+    doi: 10.5281/zenodo.23823223
+preferred-citation:
+  type: article
+  title: "HazardFuse: Hazard-Index-Guided Band Attention and Spatial Embedding Fusion Network for Leached-Metal-Associated Hazard Mapping"
+  journal: "IEEE Transactions on Geoscience and Remote Sensing"
+  status: submitted
+  authors:
+    - family-names: Karim
+      given-names: Salman
+    - family-names: Nojabaei
+      given-names: Bahareh
