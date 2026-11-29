@@ -19,7 +19,7 @@ pip install git+https://github.com/salmansust/hazardfuse.git      # latest versi
 
 ## Overview
 
-**Problem.** Metal(oid)s leached from coal combustion residual (CCR) landfills and impoundments can reach groundwater,
+**Problem.** Metals leached from coal combustion residual (CCR) landfills and impoundments can reach groundwater,
 but monitoring wells observe the resulting hazard only at discrete points [2], [3]. Between the wells, the extent of
 the hazard is unknown. Multisource remote sensing covers the whole site and has been related to metal-induced
 vegetation stress [4], [5]. Its bands are, however, heterogeneous (reflectance, vegetation indices, temporal metrics,
@@ -31,7 +31,7 @@ into a lower-HI class (0) and a higher-HI class (1), which supervise the model.
 
 ![Workflow for the hazard reference](https://raw.githubusercontent.com/salmansust/hazardfuse/main/docs/figures/workflow.jpg)
 
-*Hazard reference at the former Glen Lyn Power Station (Virginia, USA): groundwater monitoring wells → metal(oid)
+*Hazard reference at the former Glen Lyn Power Station (Virginia, USA)(Site A): groundwater monitoring wells → metal(oid)
 concentrations → hazard quotients → kriged composite HI → normalized HI → reference labels.*
 
 **Approach.** For every pixel, a 21 × 21-pixel patch of the standardised static bands enters two branches:
@@ -194,8 +194,7 @@ cleaning, the stack of the paper has 63 input bands, and the network has 97,121 
 
 ## Reproducing the paper
 
-[`notebooks/HazardFuse_paper.ipynb`](notebooks/HazardFuse_paper.ipynb) is the complete analysis of the paper (outputs
-removed). It contains:
+[`notebooks/HazardFuse_paper.ipynb`](notebooks/HazardFuse_paper.ipynb) is the complete analysis of the paper. It contains:
 - HazardFuse and the ten benchmarks under one split, one calibration rule and the same metrics;
 - three seeds, the paired block bootstrap, the band attention, and the architecture and feature-group ablations;
 - every figure and table of the paper;
