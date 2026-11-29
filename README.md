@@ -234,6 +234,60 @@ If you use HazardFuse, please cite the paper and, for the data, the Zenodo datas
 }
 ```
 
+## References
+
+1. S. Karim and B. Nojabaei, "HazardFuse: Hazard-index-guided band attention and spatial embedding fusion network for
+   leached-metal-associated hazard mapping," *IEEE Trans. Geosci. Remote Sens.*, submitted.
+2. M. Izquierdo and X. Querol, "Leaching behaviour of elements from coal combustion fly ash: An overview," *Int. J.
+   Coal Geol.*, vol. 94, pp. 54–66, 2012, doi: [10.1016/j.coal.2011.10.006](https://doi.org/10.1016/j.coal.2011.10.006).
+3. J. S. Harkness, B. Sulkin, and A. Vengosh, "Evidence for coal ash ponds leaking in the southeastern United States,"
+   *Environ. Sci. Technol.*, vol. 50, no. 12, pp. 6583–6592, 2016,
+   doi: [10.1021/acs.est.6b01727](https://doi.org/10.1021/acs.est.6b01727).
+4. M. Liu, T. Wang, A. K. Skidmore, and X. Liu, "Heavy metal-induced stress in rice crops detected using multi-temporal
+   Sentinel-2 satellite images," *Sci. Total Environ.*, vol. 637–638, pp. 18–29, 2018,
+   doi: [10.1016/j.scitotenv.2018.04.415](https://doi.org/10.1016/j.scitotenv.2018.04.415).
+5. S. Karim, B. Nojabaei, and H. Foroutan, "Phyto-identification of leached metal contamination using satellite remote
+   sensing: A case study on a coal-fired power plant," *Environ. Monit. Assess.*, vol. 198, Art. no. 263, 2026,
+   doi: [10.1007/s10661-026-15123-5](https://doi.org/10.1007/s10661-026-15123-5).
+6. S. Karim, B. Nojabaei, and H. Foroutan, "An integrated remote sensing and machine learning framework for mapping
+   hazard associated with leached metals," to be published. Code:
+   [github.com/salmansust/hazard_rs_ml](https://github.com/salmansust/hazard_rs_ml).
+7. J. Hu, L. Shen, and G. Sun, "Squeeze-and-excitation networks," in *Proc. IEEE/CVF CVPR*, 2018, pp. 7132–7141,
+   doi: [10.1109/CVPR.2018.00745](https://doi.org/10.1109/CVPR.2018.00745).
+8. F. Chollet, "Xception: Deep learning with depthwise separable convolutions," in *Proc. IEEE CVPR*, 2017,
+   pp. 1251–1258.
+9. D. P. Kingma and J. Ba, "Adam: A method for stochastic optimization," in *Proc. ICLR*, 2015, arXiv:1412.6980.
+10. D. R. Roberts *et al.*, "Cross-validation strategies for data with temporal, spatial, hierarchical, or
+    phylogenetic structure," *Ecography*, vol. 40, no. 8, pp. 913–929, 2017,
+    doi: [10.1111/ecog.02881](https://doi.org/10.1111/ecog.02881).
+11. L. Breiman, "Random forests," *Mach. Learn.*, vol. 45, no. 1, pp. 5–32, 2001,
+    doi: [10.1023/A:1010933404324](https://doi.org/10.1023/A:1010933404324).
+12. T. Chen and C. Guestrin, "XGBoost: A scalable tree boosting system," in *Proc. 22nd ACM SIGKDD*, 2016,
+    pp. 785–794.
+13. A. Sharma, X. Liu, X. Yang, and D. Shi, "A patch-based convolutional neural network for remote sensing image
+    classification," *Neural Netw.*, vol. 95, pp. 19–28, 2017,
+    doi: [10.1016/j.neunet.2017.07.017](https://doi.org/10.1016/j.neunet.2017.07.017).
+14. O. Ronneberger, P. Fischer, and T. Brox, "U-Net: Convolutional networks for biomedical image segmentation," in
+    *Proc. MICCAI*, 2015, pp. 234–241.
+15. Z. Zhou, M. M. Rahman Siddiquee, N. Tajbakhsh, and J. Liang, "UNet++: A nested U-Net architecture for medical
+    image segmentation," in *Proc. DLMIA*, 2018, pp. 3–11.
+16. Z. Zhang, Q. Liu, and Y. Wang, "Road extraction by deep residual U-Net," *IEEE Geosci. Remote Sens. Lett.*,
+    vol. 15, no. 5, pp. 749–753, 2018, doi: [10.1109/LGRS.2018.2802944](https://doi.org/10.1109/LGRS.2018.2802944).
+17. L. Rundo *et al.*, "USE-Net: Incorporating squeeze-and-excitation blocks into U-Net for prostate zonal segmentation
+    of multi-institutional MRI datasets," *Neurocomputing*, vol. 365, pp. 31–43, 2019,
+    doi: [10.1016/j.neucom.2019.07.006](https://doi.org/10.1016/j.neucom.2019.07.006).
+18. O. Oktay *et al.*, "Attention U-Net: Learning where to look for the pancreas," in *Proc. MIDL*, 2018,
+    arXiv:1804.03999.
+19. L.-C. Chen, Y. Zhu, G. Papandreou, F. Schroff, and H. Adam, "Encoder-decoder with atrous separable convolution for
+    semantic image segmentation," in *Proc. ECCV*, 2018, pp. 833–851.
+20. E. Xie, W. Wang, Z. Yu, A. Anandkumar, J. M. Alvarez, and P. Luo, "SegFormer: Simple and efficient design for
+    semantic segmentation with transformers," in *Proc. NeurIPS*, vol. 34, 2021, pp. 12077–12090.
+21. J. Cohen, "A coefficient of agreement for nominal scales," *Educ. Psychol. Meas.*, vol. 20, no. 1, pp. 37–46,
+    1960, doi: [10.1177/001316446002000104](https://doi.org/10.1177/001316446002000104).
+22. S. Karim, "Multisource remote sensing dataset for leached metal hazard mapping at four coal combustion residual
+    sites in Virginia, USA (2019–2025)," Zenodo, v1.0, 2026,
+    doi: [10.5281/zenodo.23823223](https://doi.org/10.5281/zenodo.23823223).
+
 ## Acknowledgements
 
 This work was supported by the U.S. Department of Energy, National Energy Technology Laboratory, under Award Number
