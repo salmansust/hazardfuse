@@ -1,0 +1,9 @@
+# hazardfuse predict results/glen_lyn/HazardFuse configs/new_site.yaml
+# Maps a site with a fitted model. The bands are aligned by name to the bands of the training site.
+site:
+  folder: ../data/bremo
+  name: Bremo
+  features: bremo_Features
+  labels: bremo_Label                   # optional: scores are written to metrics.json if the file exists
+
+output: ../results/bremo

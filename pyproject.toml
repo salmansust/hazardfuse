@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hazardfuse"
+dynamic = ["version"]
+description = "Hazard-index-guided band attention and spatial embedding fusion for mapping leached-metal-associated hazard from satellite and geospatial data"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Salman Karim", email = "salmankarim@vt.edu" }]
+keywords = [
+    "band attention", "deep learning", "remote sensing", "Sentinel-2", "groundwater", "hazard mapping",
+    "coal combustion residuals", "leached metals", "GeoAI",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: GIS",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "numpy>=1.23",
+    "pandas>=1.5",
+    "scipy>=1.9",
+    "scikit-learn>=1.2",
+    "tensorflow>=2.12",
+    "rasterio>=1.3",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "build>=1.0", "twine>=5"]
+
+[project.scripts]
+hazardfuse = "hazardfuse.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/salmansust/hazardfuse"
+Source = "https://github.com/salmansust/hazardfuse"
+Issues = "https://github.com/salmansust/hazardfuse/issues"
+
+[tool.setuptools.dynamic]
+version = { attr = "hazardfuse.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

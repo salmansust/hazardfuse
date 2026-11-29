@@ -1,0 +1,33 @@
+# hazardfuse fit configs/glen_lyn.yaml
+# Paths are relative to this file.
+site:                                   # arguments of hazardfuse.Site.from_folder
+  folder: ../data/glen_lyn
+  name: Glen Lyn
+  features: glen_lyn_Features           # static stack (66 bands; band descriptions = band names)
+  labels: glen_lyn_Label                # 0/1 reference labels (kriged HI split at its 25th percentile)
+  hi: glen_lyn_HI                       # optional: continuous Hazard Index
+
+seed: 42
+output: ../results/glen_lyn
+
+split:                                  # spatial block split with buffer (settings of the paper)
+  block_size: 32
+  frac: [0.70, 0.15, 0.15]
+  buffer_px: 8
+  n_trials: 500
+  seed: 42
+
+model:                                  # settings of the paper (hazardfuse.config.DEFAULT_MODEL)
+  patch: 21
+  dropout: 0.30
+  band_attention: true
+  fusion_gate: true
+  drop_bands: [QA60]
+  epochs: 100
+  batch: 256
+  lr: 0.001
+  patience: 20
+  early_stop_on: val
+  threshold_rule: prevalence
+
+data: {}                                # overrides of hazardfuse.config.DEFAULT_DATA (band cleaning)
